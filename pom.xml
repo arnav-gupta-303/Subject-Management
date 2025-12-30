@@ -9,7 +9,7 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.example</groupId>
-	<artifactId>Student-Management</artifactId>
+	<artifactId>Subject-Management</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>Student-Management</name>
 	<description>Demo project for Spring Boot</description>

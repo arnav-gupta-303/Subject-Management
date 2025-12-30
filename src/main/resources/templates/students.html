@@ -62,7 +62,7 @@
     <h2>🎓 Student Management System</h2>
 
     <!-- ADD / UPDATE FORM -->
-    <form th:action="@{/students/save}" th:object="${student}" method="post">
+    <form th:action="@{/students/save}" th:object="${subject}" method="post">
         <input type="hidden" th:field="*{roll_no}">
         <input type="text" th:field="*{name}" placeholder="Student Name" required>
         <input type="text" th:field="*{University_Name}" placeholder="University Name" required>
